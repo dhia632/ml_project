@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.joblib
+project_repo/
+mlruns/
+mlflow.db
+nohup.out
+uvicorn.log

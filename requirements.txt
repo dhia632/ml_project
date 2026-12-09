@@ -1,0 +1,16 @@
+lnumpy
+pandas
+scikit-learn
+matplotlib
+jupyter
+mlflow
+fastapi
+uvicorn
+joblib
+lightgbm
+prefect
+prefect
+black
+flake8
+bandit
+pytest
